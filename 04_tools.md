@@ -431,9 +431,11 @@ Wishbone synchronous read followed by a synchronous write
 
 ## Explore Leros Test Chip
 
-- Tjark and I did a test chip last fall
+- Tjark and I did a test chip in fall 2025
 - Four Leros cores with different memory options
 - [caravel_leros_2025](https://github.com/os-chip-design/caravel_leros_2025)
+- It is up and running :-)
+- Show the HW
 
 ## Summary
 
@@ -441,6 +443,11 @@ Wishbone synchronous read followed by a synchronous write
 - Caravel is an open-source SoC framework for tapeout
 - Wishbone is a simple bus interface for connecting components in a chip
 - Let us use those tools to build a chip!
+
+## Explore the Tools Online
+
+ * Very nice demo on the ASIC flow
+ * [Interactive Demo](https://zvea.github.io/tiny-breakout/tutorials/physical-design.html)
 
 ## Today's Lab
 
