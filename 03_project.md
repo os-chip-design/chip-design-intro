@@ -67,6 +67,13 @@ backgroundImage: url('https://marp.app/assets/hero-background.svg')
  * Special IOs (PWM and others)
  * ... your ideas
 
+## Further Idea
+
+ * Universal gates: NAND, NOR, 2:1 MUX
+ * Every circuit can be built from these universal gates
+ * Adapt yosys to synthesize circuits using only NAND gates
+ * Integrate that into our common chip
+
 ## Tapeout
 
  * With ChipFoundry and the Open MPW shuttle
