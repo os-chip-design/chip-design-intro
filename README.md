@@ -108,36 +108,7 @@ This course is an introduction to the design of digital integrated circuits. It 
 
 * quick read, no need to go into details with formulas
 
-
-### Lecture 3: Standard Cells, Interconnect (OR)
-
-- [Lecture slides](03_std_cells.md)
-
-#### Lecture outline
-
-- Introduction to standard cells
-- Role of standard cells in digital design
-- Components of a standard cell library
-- Types of standard cells (e.g., logic gates, flip-flops)
-- Power, performance, and area 
-- Characterization of standard cells
-- Models and simulation
-
-#### Lab. 3
-
-- Simulate a SkyWater130 standard cell in Spice (ngspice)
-- See Section 2.10 in the [Chip Design Booklet](https://www.imm.dtu.dk/~masca/chip-design-book.pdf)
-
-#### Project Setup
-
-- Discussion about the project
-- Form and register groups in DTU Learn
-- Choose a project component to work on (CPU, memory, peripherals, testing, etc.)
-- Sign up in the GitHub repository
-- See [The Tapeout Project](03_project.md) for instructions
-
-
-### Lecture 4: Tool Flow and Wildcat (MS)
+### Lecture 3: Tool Flow and Wildcat (MS)
 
 - [Lecture slides](04_tools.md)
 - [Project start slides](06_project_start.md)
@@ -152,7 +123,7 @@ This course is an introduction to the design of digital integrated circuits. It 
 - Wishbone and PipeCon bus overview
 - Project discusion
 
-#### Lab. 4
+#### Lab. 3
 
 1. Run steps of the LibreLane flow on a simple design from Python
   - According to Section 1.4 in the [Chip Design Booklet](https://www.imm.dtu.dk/~masca/chip-design-book.pdf)
@@ -162,12 +133,40 @@ This course is an introduction to the design of digital integrated circuits. It 
    - See Section 2.3.9 in the [Chip Design Booklet](https://www.imm.dtu.dk/~masca/chip-design-book.pdf)
 4. Integrate Wildcat and the PipeCon peripheral into the framework
 
+#### Project Setup
+
+- Discussion about the project
+- Form and register groups in DTU Learn
+- Choose a project component to work on (CPU, memory, peripherals, testing, etc.)
+- Sign up in the GitHub repository
+- See [The Tapeout Project](03_project.md) for instructions
+
 #### Reading
 
 - Lecture slides (also available as PDF in DTU-Learn)
 - [Article on OpenLane2](https://woset-workshop.github.io/PDFs/2024/17_OpenLane_2_Making_the_Most_.pdf)
 - [LibreLane Documentation](https://librelane.readthedocs.io/en/latest/)
 - [Wishbone Specification](https://cdn.opencores.org/downloads/wbspec_b4.pdf)
+
+### Lecture 4: Standard Cells, Interconnect (OR)
+
+- [Lecture slides](03_std_cells.md)
+
+#### Lecture outline
+
+- Introduction to standard cells
+- Role of standard cells in digital design
+- Components of a standard cell library
+- Types of standard cells (e.g., logic gates, flip-flops)
+- Power, performance, and area 
+- Characterization of standard cells
+- Models and simulation
+
+#### Lab. 4
+
+- Simulate a SkyWater130 standard cell in Spice (ngspice)
+- See Section 2.10 in the [Chip Design Booklet](https://www.imm.dtu.dk/~masca/chip-design-book.pdf)
+
 
 
 
